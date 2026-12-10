@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "offline-circle-bin-packer"
+version = "0.1.0"
+description = "A command\u2011line tool that packs a list of circles into a sheet of fixed width and unlimited length using a deterministic bottom\u2011left greedy heuristic. It reads radii from a CSV file, places each circle at the lowest possible y and the smallest x that keeps it inside the sheet and non\u2011overlapping, and"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { file = "LICENSE" }
+
+[project.scripts]
+"offline-circle-bin-packer" = "offline_circle_bin_packer:main"
+
+[project.urls]
+Repository = "https://github.com/ScobieWorks/offline-circle-bin-packer"
+
+[tool.setuptools]
+py-modules = ["offline_circle_bin_packer"]
